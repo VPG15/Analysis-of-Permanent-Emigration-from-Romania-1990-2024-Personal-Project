@@ -209,7 +209,7 @@ The complete methodology, statistical results, diagnostic tests, spatial impact 
 ├── spatial_model/
 │   ├── Counties.zip
 │   ├── socio-economic_data.xlsx
-│   └── spatial_analysis.ipynb
+│   └── spatial_model.ipynb
 │
 ├── tableau_dashboard/
 │   ├── Permanent Emigration from Romania 1990-2024.twbx
@@ -246,7 +246,7 @@ Contains:
 
 - [`Counties.zip`](spatial_model/Counties.zip) – Romanian county shapefiles,
 - [`socio-economic_data.xlsx`](spatial_model/socio-economic_data.xlsx) – county-level socio-economic dataset,
-- [`spatial_analysis.ipynb`](spatial_model/spatial_analysis.ipynb) – complete spatial statistical and econometric analysis.
+- [`spatial_model.ipynb`](spatial_model/spatial_model.ipynb) – complete spatial statistical and econometric analysis.
 
 ### tableau_dashboard
 

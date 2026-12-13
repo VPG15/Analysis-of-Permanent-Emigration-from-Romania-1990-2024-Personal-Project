@@ -308,7 +308,7 @@ No broken requirements found.
 ### Running the Spatial Analysis
 
 1. Extract the [`Counties.zip`](spatial_model/Counties.zip) archive located in the `spatial_model/` directory, preserving the folder structure required by the notebook.
-2. Open [`spatial_analysis.ipynb`](spatial_model/spatial_analysis.ipynb).
+2. Open [`spatial_model.ipynb`](spatial_model/spatial_model.ipynb).
 3. Select the virtual environment as the Python kernel.
 4. Execute all notebook cells.
 

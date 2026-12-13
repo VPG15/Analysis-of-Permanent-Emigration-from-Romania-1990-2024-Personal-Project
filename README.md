@@ -343,6 +343,6 @@ Possible future extensions:
 
 - spatial panel data econometric models,
 - integration of additional socio-economic indicators,
-- sensitivity analysis using alternative spatial weights matrices,
+- alternative spatial weights matrices,
 - investigation of changes in spatial migration patterns over time,
-- predictive migration analysis.
+- gravity model

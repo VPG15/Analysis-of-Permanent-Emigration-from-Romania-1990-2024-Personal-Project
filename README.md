@@ -142,7 +142,7 @@ Methods used:
 - heteroskedasticity and normality tests,
 - spatial autocorrelation analysis of regression residuals,
 
-**[👉 View the Spatial Econometric Analysis Notebook](spatial_model/spatial_analysis.ipynb)**
+**[👉 View the Spatial Econometric Analysis Notebook](spatial_model/spatial_model.ipynb)**
 
 ### Exploratory Spatial Data Analysis (ESDA)
 

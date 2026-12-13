@@ -281,7 +281,7 @@ Create the virtual environment:
 python -m venv .venv
 ```
 
-Activate the virtual environment (Windows PowerShell):
+Activate the virtual environment:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1

@@ -33,9 +33,9 @@ Dashboard features:
 
 - dynamic year filter,
 - interactive county-level map,
-- historical trend analysis,
+- historical,
 - regional comparative visualizations,
-- destination country analysis.
+- Top destination country.
 
 **[👉 View the Dashboard on Tableau Public](https://public.tableau.com/app/profile/vlad.pirvan/viz/PermanentEmigrationfromRomania1990-2024/Dashboard1?publish=yes)**
 

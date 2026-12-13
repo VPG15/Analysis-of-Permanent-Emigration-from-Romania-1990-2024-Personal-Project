@@ -222,7 +222,7 @@ The complete methodology, statistical results, diagnostic tests, spatial impact 
 
 ## Folder Description
 
-### [data/](data/)
+### [data]
 
 Contains the datasets used in the descriptive analysis and interactive dashboard.
 

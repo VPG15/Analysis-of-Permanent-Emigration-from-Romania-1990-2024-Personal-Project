@@ -109,7 +109,7 @@ The spatial econometric dataset includes the following variables:
 
 The selection of the migration experience index and the Local Human Development Index was informed by the research of Dumitru Sandu:
 - Sandu, D. (2020). [Actualizarea indicelui dezvoltării umane locale: de ce, cum și cu ce rezultate](https://doi.org/10.13140/RG.2.2.34113.68965).
-- Sandu, D. (2022). [Contextul comunitar-regional al autorecenzării la Recensământul Populației și Locuințelor 2022] (https://www.researchgate.net/publication/359488775_Contextul_comunitar-regional_al_autorecenzarii_la_Recensamantul_Populatiei_si_Locuintelor_2022).
+- Sandu, D. (2022). [Contextul comunitar-regional al autorecenzării la Recensământul Populației și Locuințelor 2022](https://www.researchgate.net/publication/359488775_Contextul_comunitar-regional_al_autorecenzarii_la_Recensamantul_Populatiei_si_Locuintelor_2022).
 - Sandu, D. (2023). [Emigrarea definitivă de dată recentă: de unde și de ce?](https://www.academia.edu/105522513/Emigrarea_definitiva_de_data_recenta_de_unde_si_de_ce).
 
 The permanent emigration rate was logarithmically transformed for econometric modeling.

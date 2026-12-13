@@ -35,7 +35,7 @@ Dashboard features:
 - interactive county-level map,
 - historical,
 - regional comparative visualizations,
-- Top destination country.
+- top destination country.
 
 **[👉 View the Dashboard on Tableau Public](https://public.tableau.com/app/profile/vlad.pirvan/viz/PermanentEmigrationfromRomania1990-2024/Dashboard1?publish=yes)**
 

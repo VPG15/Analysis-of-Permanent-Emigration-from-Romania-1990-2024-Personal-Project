@@ -222,7 +222,7 @@ The complete methodology, statistical results, diagnostic tests, spatial impact 
 
 ## Folder Description
 
-### [data]
+### data
 
 Contains the datasets used in the descriptive analysis and interactive dashboard.
 
@@ -230,7 +230,7 @@ Contains the datasets used in the descriptive analysis and interactive dashboard
 - [`processed/`](data/processed/) → processed Excel datasets obtained after data cleaning and transformation in Python.
 - [`shapefiles/`](data/shapefiles/) → Romanian county shapefiles used for geographic visualizations in Tableau.
 
-### [notebooks_processing/](notebooks_processing/)
+### notebooks_processing
 
 Contains Jupyter Notebook files used for:
 
@@ -240,7 +240,7 @@ Contains Jupyter Notebook files used for:
 - variable construction,
 - preparation of datasets for the Tableau dashboard.
 
-### [spatial_model/](spatial_model/)
+### spatial_model
 
 Contains:
 
@@ -248,7 +248,7 @@ Contains:
 - [`socio-economic_data.xlsx`](spatial_model/socio-economic_data.xlsx) – county-level socio-economic dataset,
 - [`spatial_analysis.ipynb`](spatial_model/spatial_analysis.ipynb) – complete spatial statistical and econometric analysis.
 
-### [tableau_dashboard/](tableau_dashboard/)
+### tableau_dashboard
 
 Contains:
 
